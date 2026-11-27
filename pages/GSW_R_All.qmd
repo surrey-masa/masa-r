@@ -142,8 +142,7 @@ If a script contains unsaved changes, its name will appear in red with an asteri
 
 ::: {.callout-caution icon="false"}
 ### [{{< fa laptop-code >}}]{style="color: #2E6B4E;"}  Task
-- Create a new script and save it in a **dedicated folder** for the R work on this module.
-(This folder will be used to store all of your R scripts and data files for these workshops.)
+- Create a new script and save it 
 :::
 
 ***Video***
@@ -250,7 +249,7 @@ The video below below summarises and demonstrates writing and running code in R.
 - 1:55 – Is it better to write code in a script or in the console?
 :::
 
-## Workshop 1 data: Three penguins
+## Data: Three penguins
 
 We will base most of the remaining workshop examples and tasks around some data on penguins.
 
@@ -317,8 +316,6 @@ One type of operator is arithmetic operators. These are the operators used for e
 
 ::: {style="margin-top: 2em;"}
 :::
-
-We'll come across some other operators through the workshops.
 
 ::: {style="margin-top: 2em;"}
 :::
@@ -575,7 +572,7 @@ y
 
 ***Video***
 
-The video below explains expressions and assignments. Note the video refers to "variables" rather than "objects". Although these terms are often used interchangeably, we will use the term "object" in these workshops.
+The video below explains expressions and assignments. Note the video refers to "variables" rather than "objects". Although these terms are often used interchangeably, we will use the term "object" in this workshop.
 
 <div style="text-align: center;">
   <iframe
@@ -1088,7 +1085,7 @@ class(penguins_small$body_mass_g)
 
 We've already seen that R can store both numeric values (such as 3750) and character values (such as "Adelie"). More generally, R represents different kinds of data using different data types.
 
-The three main data types we will encounter in these workshops are:
+The three main data types are:
 
 - numeric – numbers!
 - character – text (or numbers stored as text)
@@ -1197,8 +1194,6 @@ You can check that a package has been loaded successfully by looking in the Pack
 ::: {style="margin-top: 2em;"}
 :::
 
-In the next two workshops, we will use a range of packages to perform additional tasks in R.
-
 ::: {style="margin-top: 2em;"}
 :::
 
@@ -1233,8 +1228,6 @@ To check the package has been loaded successfully, click on the "Packages" tab w
 ***Video***
 
 The video below demonstrates how to install and load an R package.
-
-*Note*: The examples used in the video are the dplyr and readxl packages. We do not require these packages for this workshop - we only need to install and load the Hmisc package.
 
 <div style="text-align: center;">
   <iframe
