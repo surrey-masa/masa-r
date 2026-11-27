@@ -8,18 +8,36 @@ format:
 
 ## Overview
 
-This is an introductory course in R, aimed at complete beginners.
+This is an introductory course in R, aimed at complete beginners. You will learn how to navigate the RStudio interface, create and edit scripts, and run basic R code.
 
 Please be aware that this course is in development and the contents of this site are likely to change in the future.
 
 ::: {.callout-tip icon="false"}
-### [{{< fa regular lightbulb >}}]{style="color: #872046;"} Learning outcomes
+### [{{< fa regular lightbulb >}}]{style="color: #872046;"}  Learning outcomes
 
-By the end of this course, you should be able to:
+By the end of this session, you should be able to:
 
-- [xxxxxx]{style="color: #872046;"} xxxxx
-- [xxxxxx]{style="color: #872046;"} xxxxx
+- Navigate the RStudio interface
+- Understand the purpose of a script and how to create and save one
+- Write and run R code from a script
+- Write R commands to perform simple arithmetic calculations
+- Understand the purpose of comments and how to write them in R
+- Distinguish between expressions and assignments
+- Use the correct syntax to assign numeric vs. character values to objects
+- Refer to stored values using object names
+- Use built-in R functions with the correct basic syntax
+- Use the combine function (c()) to group multiple numeric or character values into a single vector
+- Describe the structure of a data frame and create one by combining vectors
+- Use the $ operator to select a column from a data frame and apply functions to it
+- Identify the main data types used in R
+- Install and load R packages
+- Import Excel data into R
+- Troubleshoot some common coding errors
 :::
+
+**Structure of the session**
+
+Set-up, followed by explanations, demos and short tasks to address each learning outcome. 
 
 ## Target audience
 
@@ -33,17 +51,7 @@ For the live workshop, participants will need access to a laptop with R and RStu
 
 ## Workshop code & templates
 
-The material in this course lines up with the *Getting started with R & RStudio* workshop delivered by MASA.
-
-Code and examples taken directly from the workshop are shown in green panels like the one below, so you can easily match what you see here to the live workshop materials.
-
-The materials also include additional syntax, examples, and explanations to complement the workshop, and can be used as an extension or self-study resource.
-
-::: {.panel-tabset .panel-green group="language"}
-## R
-
-Workshop code and examples are shown in green panels like this one
-:::
+The material in this course lines up with the *Getting started with R & RStudio* workshop delivered by MASA, following the same explanations, tasks and examples.
 
 **Template code**
 
@@ -54,18 +62,3 @@ Sometimes code is shown in blue panels like the one below. This code cannot be d
 
 Template code is shown in blue panels like this one
 :::
-
-## Exercises
-
-Exercises in these materials are labelled according to their level of difficulty:
-
-:::: dplyr-table
-| Level | Description |
-|-----------------------|-------------------------------------------------|
-| {{< fa star >}} {{< fa regular star >}} {{< fa regular star >}} | Level 1 exercises are similar to the workshop examples. |
-| {{< fa star >}} {{< fa star >}} {{< fa regular star >}} | Level 2 exercises extend the workshop examples, for example by using a different function. |
-| {{< fa star >}} {{< fa star >}} {{< fa star >}} | Level 3 exercises go beyond the workshop examples, for example by combining multiple ideas or extending the syntax covered. |
-
-::: {#levels-table}
-:::
-::::
