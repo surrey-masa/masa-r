@@ -27,7 +27,7 @@ This course is designed for anyone who has learned the basics of R and RStudio a
 
 ## Prerequisites
 
-You should have a basic working knowledge of R and RStudio, up to the level covered in the *Getting Started with R & RStudio* workshop \[link\].
+You should have a basic working knowledge of R and RStudio, up to the level covered in the **Getting Started with R & RStudio** workshop.
 
 <a href="https://surreylearn.surrey.ac.uk/d2l/le/lessons/215610/topics/3265989" target="_blank" rel="noopener"> These tutorial videos</a> also cover the pre-requisite material.
 

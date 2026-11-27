@@ -5,7 +5,7 @@ book:
         - text: "Overview"
           href: pages/GSW_R_1_Overview.qmd
         - text: "ALL FOR NOW"
-          href: pages/GSW_R_2.qmd
+          href: pages/GSW_R_All.qmd
     - part: "Intermediate R & RStudio"
       chapters:
         - text: "Overview"

@@ -2,11 +2,7 @@
 number-sections: false
 ---
 
-# R workshop 1:<br>Getting started in R and data handling
-
-## Introduction
-
-Over three workshops this semester, you’ll be learning the basics of R and RStudio.
+# Getting started with R & RStudio
 
 ### What are R and RStudio?
 
@@ -21,11 +17,11 @@ R is the name of the programming language, while RStudio is an environment for w
 - Widely used across scientific research disciplines
 - A valuable skill for both further study and future careers
 
-While many of the tasks covered in these workshops could be completed in other software such as Excel, the coding skills you develop will form the basis for conducting more advanced analyses in R and other statistical software.
+This workshop covers the basics of R. Although many of the tasks shown could also be carried out in software such as Excel, the skills introduced provide a foundation for much more advanced data analysis.
 
 ## Workshop 1 overview
 
-In the first workshop, you will learn how to navigate the RStudio interface, create and edit scripts, and run basic R code.
+In this workshop, you will learn how to navigate the RStudio interface, create and edit scripts, and run basic R code.
 
 Some more specific learning outcomes are given below - this may look like a lot, but most of these are small skills that fit together to help you become confident using the basics of R and RStudio.
 
@@ -48,6 +44,7 @@ By the end of this session, you should be able to:
 - Use the $ operator to select a column from a data frame and apply functions to it
 - Identify the main data types used in R
 - Install and load R packages
+- Import Excel data into R
 - Troubleshoot some common coding errors
 :::
 
@@ -82,7 +79,7 @@ If you do not have a personal laptop, if your device does not support R/RStudio 
 
 - **Library laptops:** The library has laptops which can be borrowed for seven days. All library laptops have R & RStudio installed on them. <a href="https://my.surrey.ac.uk/it/laptop-loans" target="_blank" rel="noopener">More information on library laptop loans can be found here</a>.
 - **Online use of R/RStudio** via <a href="https://posit.cloud/spaces/701987" target="_blank" rel="noopener">Posit Cloud</a>. This website allows you to use RStudio online through your web browser. A free account is required, and usage is limited under the free plan, but the platform functions much like the desktop version of RStudio.
-- Outside of the workshops, R and RStudio are available on **all Library computers** and in the AP (Austin Pearce) computer labs.
+- Outside of the workshop, R and RStudio are available on **all Library computers** and in the AP (Austin Pearce) computer labs.
 
 ::: {style="margin-top: 2em;"}
 :::
@@ -1271,10 +1268,6 @@ The video below demonstrates how to install and load an R package.
 
 *Note*: The examples used in the video are the dplyr and readxl packages. We do not require these packages for this workshop - we only need to install and load the Hmisc package.
 
-- The video imports a file called "iris" - ours is called "penguins_small", so whenever the video refers to "iris", replace this with "penguins_small" in your code
-- The video uses: Session > Set Working Directory > *Choose Directory* to import the data. Session > Set Working Directory > *To Source File Location* is quicker if your Excel file is saved in the same location asyour script, but either method is fine.
-- The "previous video" referred to in the video is the video about installing packages, which...
-
 <div style="text-align: center;">
   <iframe
     width="80%"
@@ -1294,7 +1287,30 @@ The video below demonstrates how to install and load an R package.
 - 4:22 – Installing the readxl package (and summary slide)
 :::
 
-## Extension: Exploring a data frame
+## Importing Excel data
+
+::: {.callout-tip icon="false"}
+### [{{< fa regular lightbulb >}}]{style="color: #872046;"}  Learning outcome
+- Import Excel data into R
+:::
+
+
+### The iris dataset
+
+### Importing data: overview
+
+### Importing data: preparing for import
+
+### Importing data via the Environment pane
+
+
+## Exploring the iris dataset
+
+
+
+
+
+
 
 Have a go at using some of the functions below to explore the `penguins_small` data frame in more detail.
 
