@@ -23,7 +23,6 @@ book:
     logo: images/LLS_SUBBRAND_LOGOS_PNG_Maths_Left_White@600x.png
     title: "R & RStudio"
     right:
-      - logo: images/stag_logo.png
   page-footer:
     center: |
       Licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
