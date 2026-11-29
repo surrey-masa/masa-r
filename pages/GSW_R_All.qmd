@@ -78,7 +78,7 @@ The table below explains what each pane is used for:
 | Source | The source pane is mainly used for writing and editing R scripts (documents containing code). |
 | Console | The Console is where your R code runs and where you can see the results. |
 | Environment | The Environment pane has 4 tabs: Environment, History, Connections, and Tutorial. You will mostly use the Environment tab, which displays information about the data and objects you have stored. |
-| Output | The output pane has several tabs (Files, Plots, Packages etc.). In these workshops we'll use the packages tab, which lists the R packages installed on your computer (more on packages later), and the plots tab, which displays graphs that you create. |
+| Output | The output pane has several tabs (Files, Plots, Packages etc.). The packages tab lists the R packages installed on your computer (more on packages later), and the plots tab displays graphs that you create. |
 :::
 
 ::: {.callout-note icon="false" collapse="true"}
@@ -1257,9 +1257,7 @@ The video below demonstrates how to install and load an R package.
 
 ### Importing data: overview
 
-Being able to construct vectors and data frames is a useful skill in R.
-
-However, for the main dataset being analysed, you would usually import the data rather than construct a data frame from scratch (for example, from an Excel file).
+Being able to construct vectors and data frames is a useful skill in R. However, for the main dataset being analysed, you would usually import the data rather than construct a data frame from scratch (for example, from an Excel file).
 
 To illustrate, we will use the iris dataset.
 
@@ -1299,8 +1297,7 @@ There are five variables:
 Before importing, check that your data:
 
 - Has one variable per column
-- Has column names in the first row
-- R will use these as the variable names in the data frame
+- Has column names in the first row (R will use these as the variable names in the data frame)
 - Has the data directly underneath the column names, with one observation per row
 - Uses simple column names where possible. For simplicity, avoid spaces and special characters (underscores are fine).
 
@@ -1311,11 +1308,13 @@ Before importing your own data, it is worth checking these requirements. The iri
 
 There are several ways to import data into RStudio, including writing the import code directly or using the menus available in the RStudio interface.
 
-One of the simplest approaches is to use the Import options in the Environment tab of the Environment pane. This is the method we will use in this workshop.
+One of the simplest approaches is to use the Import options in the **Environment tab** of the Environment pane.
 
-1. In the Environment tab of the Environment pane, click Import and choose the appropriate option from the dropdown menu for your data source. We are importing an Excel file, so we'll select "From Excel".
+Follow the steps below to import a dataset using this method:
 
-![](../images/import_env.png){width="400" style="display:block; margin: 2em auto;"}
+1. In the Environment tab of the Environment pane, click Import and choose the appropriate option from the dropdown menu for your data source. We are importing an Excel file, so we'll select **"From Excel"**.
+
+![](../images/import_env.png){width="300" style="display:block; margin: 2em auto;"}
 
 ::: {style="margin-top: 2em;"}
 :::
@@ -1350,11 +1349,9 @@ One of the simplest approaches is to use the Import options in the Environment t
 ::: {style="margin-top: 2em;"}
 :::
 
-Another common approach is to import data by writing the import code directly, shown below.
-
 ***Video***
 
-The video below demonstrates how to import an Excel file by first setting the working directory and then running the import code.
+The video below demonstrate another way to import an Excel file - by first setting the working directory and then running the import code.
 
 <div style="text-align: center;">
   <iframe
@@ -1378,44 +1375,105 @@ The video below demonstrates how to import an Excel file by first setting the wo
 
 ## Exploring the iris dataset
 
+Use the tasks below to explore the iris dataset and practise some of the skills you have learned during this session.
 
-
-
-
-
-
-Have a go at using some of the functions below to explore the `penguins_small` data frame in more detail.
+::: {.callout-caution icon="false"}
+### [{{< fa laptop-code >}}]{style="color: #2E6B4E;"}  Task
+Have a go at using some of the functions below to explore the `iris` data frame in more detail.
+:::
 
 ::: {style="margin-top: 2em;"}
 :::
 
 | Task | Code |
 |------|------|
-| Find the number of columns | `ncol(penguins_small)` |
-| Find the number of rows | `nrow(penguins_small)` |
-| Select a single column (variable) | `penguins_small$species` |
-| Look at the first few rows of data | `head(penguins_small)` |
-| Look at the structure of the data | `str(penguins_small)` |
-| Count the number of each species | `table(penguins_small$species)` |
-| Find the mean body mass | `mean(penguins_small$body_mass_g)` |
-| Find the minimum body mass | `min(penguins_small$body_mass_g)` |
-| Generate basic summary statistics | `summary(penguins_small)` |
-| Generate more detailed summary statistics | `describe(penguins_small)`* |
+| Find the number of columns | `ncol(iris)` |
+| Find the number of rows | `nrow(iris)` |
+| Select a single column (variable) | `iris$Sepal.Length` |
+| Look at the first few rows of data | `head(iris)` |
+| Look at the structure of the data | `str(iris)` |
+| Count the number of each species | `table(iris$Species)` |
+| Generate basic summary statistics | `summary(iris)` |
+| Generate more detailed summary statistics | `describe(iris)`* |
 
 *the describe function is contained within the Hmisc package (which we installed in the previous section). Therefore, this function will only run properly if you have the Hmisc package installed and loaded.
+
+
+:::: {.callout-caution icon="false"}
+### [{{< fa laptop-code >}}]{style="color: #2E6B4E;"}  Task
+
+Have a go at coding the following:
+
+- Use the `mean()` function find the mean sepal length
+- Use the `min()` function to find the minimum petal width
+- Use the `max(`)` function to find the maximum petal width
+
+::: {.callout-caution icon="false" collapse="true"}
+### [{{< fa magnifying-glass >}}]{style="color: #2E6B4E;"} Answer
+
+```{r}
+# Mean sepal length
+mean(iris$Sepal.Length)
+
+# Minimum petal width
+min(iris$Petal.Width)
+
+# Maximum petal width
+max(iris$Petal.Width)
+
+```
+:::
+
+::: {style="margin-top: 0.1em;"}
+:::
+
+::::
+
+:::: {.callout-caution icon="false"}
+### [{{< fa laptop-code >}}]{style="color: #2E6B4E;"}  Extended task
+
+The code below creates a scatter plot where:
+
+- x is the name of the vector of data for the x axis
+- y is the name of the vector of data for the y axis
+- The remaining arguments add a main title and axis labels to the plot
+
+```{r}
+#| eval: false
+plot(x, y, main = "Title", 
+     xlab = "x-label", ylab = "y-label")
+```
+
+By filling in the blanks in the template code below, produce a scatter plot of sepal width against sepal length, with a suitable title and axis labels.
+
+```{r}
+#| eval: false
+plot(____, ______, main = "_______", 
+     xlab = "_____", ylab = "________")
+```
+
+::: {.callout-caution icon="false" collapse="true"}
+### [{{< fa magnifying-glass >}}]{style="color: #2E6B4E;"} Answer
+
+```{r}
+plot(Sepal.Length, Sepal.Width, main = "Scatter plot of sepal width against sepal length", 
+     xlab = "Sepal length (cm)", ylab = "Sepal width (cm)")
+```
+:::
+
+::: {style="margin-top: 0.1em;"}
+:::
+
+::::
 
 ::: {style="margin-top: 2em;"}
 :::
 
-With such a small dataset, some of these functions are not very useful. For example, we can easily see that the data frame contains 3 rows and 2 columns just by looking at it. However, when working with larger datasets containing hundreds or thousands of rows, functions that summarise the structure and contents of a data frame become extremely useful.
 
-In the next workshop, we'll continue to look at functions for exploring and summarising data frames and their columns.
 
 ## Feedback
 
-
-<iframe width="100%" height="800px" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=kyaQa3QQqkCeIdiURqLrtVgcZHyUszJDvoXhoILzj8dUMVdSMEQ4SVoxUDhaTkdEUDRVMkZSNUE4My4u&embed=true" frameborder="0" marginwidth="0" marginheight="0" style="border: none; max-width:100%; max-height:100vh" allowfullscreen webkitallowfullscreen mozallowfullscreen msallowfullscreen> </iframe>
-
+<iframe width="100%" height="1000px" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=kyaQa3QQqkCeIdiURqLrtVgcZHyUszJDvoXhoILzj8dUMlpJMU80S1hDUzFGTzBFVllMREUzOTU0Ti4u&embed=true" frameborder="0" marginwidth="0" marginheight="0" style="border: none; max-width:100%; max-height:100vh" allowfullscreen webkitallowfullscreen mozallowfullscreen msallowfullscreen> </iframe>
 
 ## Summary
 
@@ -1464,7 +1522,7 @@ Below is a summary of the main concepts covered in this workshop.
 ::: {.callout-tip icon="false" collapse="true"}
 ### [{{< fa regular lightbulb >}}]{style="color: #872046;"} Data types
 
-- The main data types encountered in these workshops are:
+- The main data types are:
   - **numeric** (numbers)
   - **character** (text)
   - **factor** (categorical data)
@@ -1481,6 +1539,18 @@ Below is a summary of the main concepts covered in this workshop.
 - Use `install.packages()` to install a package and `library()` to load it.
 - Loaded packages have a tick next to their name in the **Packages** tab.
 :::
+
+::: {.callout-tip icon="false" collapse="true"}
+### [{{< fa regular lightbulb >}}]{style="color: #872046;"} Importing Excel data
+
+- In practice, datasets are usually imported rather than created manually using data.frame().
+- Different file types require different import functions (e.g. Excel files, CSV files, SPSS files).
+- Before importing, check that:
+  - each column represents a variable
+  - the first row contains the column names
+  - each row represents a single observation
+  - column names are simple and consistent
+- One of the easiest ways to import data in RStudio is via the Import options in the Environment pane
 
 ::: {.callout-tip icon="false" collapse="true"}
 ### [{{< fa regular lightbulb >}}]{style="color: #872046;"} Troubleshooting tips
