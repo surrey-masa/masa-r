@@ -1398,6 +1398,8 @@ Have a go at using some of the functions below to explore the `iris` data frame 
 
 *the describe function is contained within the Hmisc package (which we installed in the previous section). Therefore, this function will only run properly if you have the Hmisc package installed and loaded.
 
+::: {style="margin-top: 0.1em;"}
+:::
 
 :::: {.callout-caution icon="false"}
 ### [{{< fa laptop-code >}}]{style="color: #2E6B4E;"}  Task
@@ -1433,6 +1435,9 @@ max(iris$Petal.Width)
 :::
 
 ::::
+
+::: {style="margin-top: 0.1em;"}
+:::
 
 :::: {.callout-caution icon="false"}
 ### [{{< fa laptop-code >}}]{style="color: #2E6B4E;"}  Extended task
@@ -1556,6 +1561,8 @@ Below is a summary of the main concepts covered in this workshop.
   - each row represents a single observation
   - column names are simple and consistent
 - One of the easiest ways to import data in RStudio is via the Import options in the Environment pane
+
+:::
 
 ::: {.callout-tip icon="false" collapse="true"}
 ### [{{< fa regular lightbulb >}}]{style="color: #872046;"} Troubleshooting tips
