@@ -1413,7 +1413,6 @@ Have a go at coding the following:
 
 ```{r}
 #| echo: false
-
 iris <- data.frame(iris)
 ```
 
@@ -1462,7 +1461,7 @@ plot(____, ______, main = "_______",
 ### [{{< fa magnifying-glass >}}]{style="color: #2E6B4E;"} Answer
 
 ```{r}
-plot(Sepal.Length, Sepal.Width, main = "Scatter plot of sepal width against sepal length", 
+plot(iris$Sepal.Length, iris$Sepal.Width, main = "Scatter plot of sepal width against sepal length", 
      xlab = "Sepal length (cm)", ylab = "Sepal width (cm)")
 ```
 :::
