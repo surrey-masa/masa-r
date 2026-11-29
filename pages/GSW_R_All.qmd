@@ -1412,6 +1412,12 @@ Have a go at coding the following:
 ### [{{< fa magnifying-glass >}}]{style="color: #2E6B4E;"} Answer
 
 ```{r}
+#| echo: false
+
+iris <- data.frame(iris)
+```
+
+```{r}
 # Mean sepal length
 mean(iris$Sepal.Length)
 
