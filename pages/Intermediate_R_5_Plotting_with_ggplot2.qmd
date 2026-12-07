@@ -741,7 +741,7 @@ ggsave("my_plot.png", width = 8, height = 5)
 ### Population by continent in 2007
 
 :::: {.callout-note icon="false"}
-### [{{< fa pencil >}}]{style="color: #9e9e9e;"} Exercise 2
+### [{{< fa pencil >}}]{style="color: #9e9e9e;"} Exercise 1
 
 LEVEL: {{< fa star >}} {{< fa regular star >}} {{< fa regular star >}}
 
@@ -765,12 +765,16 @@ ggplot(gapminder_2007, aes(x = continent, y = pop)) +
        y = "Population")
 ```
 :::
+
+::: {style="margin-top: 0.1em;"}
+:::
+
 ::::
 
 ### UK population over time
 
 ::::: {.callout-note icon="false"}
-### [{{< fa pencil >}}]{style="color: #9e9e9e;"} Exercise 1
+### [{{< fa pencil >}}]{style="color: #9e9e9e;"} Exercise 2
 
 LEVEL: {{< fa star >}} {{< fa star >}} {{< fa regular star >}}
 
@@ -832,6 +836,10 @@ ggplot(gapminder_uk_mil, aes(x = year, y = pop_mil)) +
   scale_y_continuous(limits = c(50, 62.5), breaks = seq(50, 62.5, by = 2.5))
 ```
 :::
+
+::: {style="margin-top: 0.1em;"}
+:::
+
 :::::
 
 ### Life expectancy by continent in 1997 vs 2007
@@ -865,6 +873,10 @@ ggplot(gapminder_97_07, aes(x = year, y = lifeExp)) +
        y = "Life expectancy")
 ```
 :::
+
+::: {style="margin-top: 0.1em;"}
+:::
+
 ::::
 
 ## Summary

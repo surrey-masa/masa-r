@@ -1063,6 +1063,10 @@ Filter the `gapminder` data to produce a new data frame called `gapminder_post_1
 gapminder_post_1970 <- gapminder |> filter(year>=1970)
 ```
 :::
+
+::: {style="margin-top: 0.1em;"}
+:::
+
 ::::
 
 ### UK
@@ -1082,6 +1086,10 @@ Filter the `gapminder` data to produce a new data frame called `gapminder_UK` wh
 gapminder_UK <- gapminder |> filter(country=="United Kingdom")
 ```
 :::
+
+::: {style="margin-top: 0.1em;"}
+:::
+
 ::::
 
 ### Europe post-1990
@@ -1112,6 +1120,10 @@ europe_post1990 <- gapminder |>
   select(country, year, pop, lifeExp, gdpPercap)
 ```
 :::
+
+::: {style="margin-top: 0.1em;"}
+:::
+
 ::::
 
 ### 2007 data with population in millions
@@ -1144,6 +1156,10 @@ gm_2007_popmil <-
   mutate(pop_mil = pop/1000000)
 ```
 :::
+
+::: {style="margin-top: 0.1em;"}
+:::
+
 :::::
 
 ### France and Germany
@@ -1184,6 +1200,10 @@ france_germany <- gapminder |>
 
 This approach is often more concise and readable than combining several conditions with `|`.
 :::
+
+::: {style="margin-top: 0.1em;"}
+:::
+
 :::::
 
 ### 1957 vs. 2007 comparison
@@ -1208,6 +1228,10 @@ gapminder |>
   )
 ```
 :::
+
+::: {style="margin-top: 0.1em;"}
+:::
+
 ::::
 
 ## Summary
