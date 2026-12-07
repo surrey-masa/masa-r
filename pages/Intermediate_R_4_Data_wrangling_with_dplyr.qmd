@@ -431,6 +431,7 @@ Column operations allow you to select, rename, create, or otherwise manipulate t
 | `select(...)`  | Selects columns to be included in the data. |
 | `rename(...)`  | Changes the names of columns.               |
 | `mutate(...)`  | Creates new columns.                        |
+:::
 
 ### Selecting columns: select()
 

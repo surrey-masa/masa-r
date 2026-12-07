@@ -144,7 +144,7 @@ summary(gapminder)
 
 Another useful function is `describe()` from the Hmisc package. This provides a more detailed summary than `summary()`, and also indicates whether any variables contain missing values:
 
-::: {.panel-tabset group="language"}
+::: {.panel-tabset .panel-green group="language"}
 ## R
 
 ```{r}

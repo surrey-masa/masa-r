@@ -8,7 +8,7 @@ format:
 
 ## Overview
 
-This is an intermediate course in R, focused on data manipulation and plotting.
+This is an intermediate course in R, focused on data wrangling and plotting.
 
 Please be aware that this course is in development and the contents of this site are likely to change in the future.
 
@@ -17,7 +17,7 @@ Please be aware that this course is in development and the contents of this site
 
 By the end of this course, you should be able to:
 
-- [Manipulate data frames]{style="color: #872046;"} by applying functions from the dplyr package (e.g. sorting, filtering, grouping, summarising), either to create summaries or prepare data for further analysis
+- [Wrangle data frames]{style="color: #872046;"} by applying functions from the dplyr package (e.g. sorting, filtering, grouping, summarising), either to create summaries or prepare data for further analysis
 - [Create and customise plots]{style="color: #872046;"} using the ggplot2 package
 :::
 

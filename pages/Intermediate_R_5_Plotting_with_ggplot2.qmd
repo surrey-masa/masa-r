@@ -829,7 +829,7 @@ ggplot(gapminder_uk_mil, aes(x = year, y = pop_mil)) +
        y = "Population (millions)") +
   theme_minimal() + 
   scale_x_continuous(limits = c(1952, 2007), breaks = seq(1952, 2007, by = 5)) +
-  scale_y_continuous(limits = c(5, 7))
+  scale_y_continuous(limits = c(50, 62.5), breaks = seq(50, 62.5, by = 2.5))
 ```
 :::
 :::::
